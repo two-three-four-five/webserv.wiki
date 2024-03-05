@@ -1,12 +1,9 @@
 # Webserv Config Directives
 
-[Example Configuration](Webserv-Config-Directives#example-configuration)
-
-[Directives](Webserv-Config-Directives#directives)
-
-- [events](Webserv-Config-Directives#events)
-
-- [worker_connections](Webserv-Config-Directives#worker_connections)
+- [Example Configuration](Webserv-Config-Directives#example-configuration)
+- [Directives](Webserv-Config-Directives#directives)
+	- [events](Webserv-Config-Directives#events)
+	- [worker_connections](Webserv-Config-Directives#worker_connections)
 
 ## Example Configuration
 
