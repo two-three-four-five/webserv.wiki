@@ -23,7 +23,7 @@ events {
 <pre>
 Syntax: <b>events</b> ;
 Default: 
-Context: 
+Context: main
 </pre>
 
 ### worker_connections
@@ -31,5 +31,5 @@ Context:
 <pre>
 Syntax: <b>worker_connections</b> ;
 Default: 
-Context: 
+Context: events
 </pre>

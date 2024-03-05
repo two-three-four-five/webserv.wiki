@@ -28,7 +28,7 @@
 <pre>
 Syntax: <b>allow_methods</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### autoindex
@@ -36,7 +36,7 @@ Context:
 <pre>
 Syntax: <b>autoindex</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### client_body_timeout
@@ -44,7 +44,7 @@ Context:
 <pre>
 Syntax: <b>client_body_timeout</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### client_header_timeout
@@ -52,7 +52,7 @@ Context:
 <pre>
 Syntax: <b>client_header_timeout</b> ;
 Default: 
-Context: 
+Context: http, server
 </pre>
 
 ### client_max_body_size
@@ -60,7 +60,7 @@ Context:
 <pre>
 Syntax: <b>client_max_body_size</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### default_type
@@ -68,7 +68,7 @@ Context:
 <pre>
 Syntax: <b>default_type</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### error_page
@@ -76,7 +76,7 @@ Context:
 <pre>
 Syntax: <b>error_page</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### index
@@ -84,7 +84,7 @@ Context:
 <pre>
 Syntax: <b>index</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### keepalive_timeout
@@ -92,7 +92,7 @@ Context:
 <pre>
 Syntax: <b>keepalive_timeout</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### root
@@ -100,7 +100,7 @@ Context:
 <pre>
 Syntax: <b>root</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### send_timeout
@@ -108,7 +108,7 @@ Context:
 <pre>
 Syntax: <b>send_timeout</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 
 ### types
@@ -116,6 +116,6 @@ Context:
 <pre>
 Syntax: <b>types</b> ;
 Default: 
-Context: 
+Context: http, server, location
 </pre>
 

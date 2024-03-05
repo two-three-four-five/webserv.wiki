@@ -24,7 +24,7 @@
 <pre>
 Syntax: <b>alias</b> ;
 Default: 
-Context: 
+Context: location
 </pre>
 
 
@@ -33,7 +33,7 @@ Context:
 <pre>
 Syntax: <b>cgi_path</b> ;
 Default: 
-Context: 
+Context: location
 </pre>
 
 ### listen
@@ -41,7 +41,7 @@ Context:
 <pre>
 Syntax: <b>listen</b> ;
 Default: 
-Context: 
+Context: server
 </pre>
 
 ### http
@@ -49,7 +49,7 @@ Context:
 <pre>
 Syntax: <b>http</b> ;
 Default: 
-Context: 
+Context: main
 </pre>
 
 ### location
@@ -57,7 +57,7 @@ Context:
 <pre>
 Syntax: <b>location</b> ;
 Default: 
-Context: 
+Context: server
 </pre>
 
 ### proxy_pass
@@ -65,7 +65,7 @@ Context:
 <pre>
 Syntax: <b>proxy_pass</b> ;
 Default: 
-Context: 
+Context: location
 </pre>
 
 ### server
@@ -73,7 +73,7 @@ Context:
 <pre>
 Syntax: <b>server</b> ;
 Default: 
-Context: 
+Context: http
 </pre>
 
 ### server_name
@@ -81,5 +81,5 @@ Context:
 <pre>
 Syntax: <b>server_name</b> ;
 Default: 
-Context: 
+Context: server
 </pre>
