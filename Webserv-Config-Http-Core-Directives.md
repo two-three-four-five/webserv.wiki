@@ -1,32 +1,32 @@
 # Webserv Config Http Core Directives
 
-[Example Configuration](Webserv-Config-Http-Core-Directives.md#example-configuration)
+[Example Configuration](Webserv-Config-Http-Core-Directives#example-configuration)
 
-[Directives](Webserv-Config-Http-Core-Directives.md#directives)
+[Directives](Webserv-Config-Http-Core-Directives#directives)
 
-- [allow_methods](Webserv-Config-Http-Core-Directives.md#allow_methods)
+- [allow_methods](Webserv-Config-Http-Core-Directives#allow_methods)
 
-- [autoindex](Webserv-Config-Http-Core-Directives.md#autoindex)
+- [autoindex](Webserv-Config-Http-Core-Directives#autoindex)
 
-- [client_body_timeout](Webserv-Config-Http-Core-Directives.md#client_body_timeout)
+- [client_body_timeout](Webserv-Config-Http-Core-Directives#client_body_timeout)
 
-- [client_header_timeout](Webserv-Config-Http-Core-Directives.md#client_header_timeout)
+- [client_header_timeout](Webserv-Config-Http-Core-Directives#client_header_timeout)
 
-- [client_max_body_size](Webserv-Config-Http-Core-Directives.md#client_max_body_size)
+- [client_max_body_size](Webserv-Config-Http-Core-Directives#client_max_body_size)
 
-- [default_type](Webserv-Config-Http-Core-Directives.md#default_type)
+- [default_type](Webserv-Config-Http-Core-Directives#default_type)
 
-- [error_page](Webserv-Config-Http-Core-Directives.md#error_page)
+- [error_page](Webserv-Config-Http-Core-Directives#error_page)
 
-- [index](Webserv-Config-Http-Core-Directives.md#index)
+- [index](Webserv-Config-Http-Core-Directives#index)
 
-- [keepalive_timeout](Webserv-Config-Http-Core-Directives.md#keepalive_timeout)
+- [keepalive_timeout](Webserv-Config-Http-Core-Directives#keepalive_timeout)
 
-- [root](Webserv-Config-Http-Core-Directives.md#root)
+- [root](Webserv-Config-Http-Core-Directives#root)
 
-- [send_timeout](Webserv-Config-Http-Core-Directives.md#send_timeout)
+- [send_timeout](Webserv-Config-Http-Core-Directives#send_timeout)
 
-- [types](Webserv-Config-Http-Core-Directives.md#types)
+- [types](Webserv-Config-Http-Core-Directives#types)
 
 ## Example Configuration
 

@@ -1,24 +1,24 @@
 # Webserv Config Http Directives
 
-[Example Configuration](Webserv-Config-Http-Directives.md#example-configuration)
+[Example Configuration](Webserv-Config-Http-Directives#example-configuration)
 
-[Directives](Webserv-Config-Http-Directives.md#directives)
+[Directives](Webserv-Config-Http-Directives#directives)
 
-- [alias](Webserv-Config-Http-Directives.md#alias)
+- [alias](Webserv-Config-Http-Directives#alias)
 
-- [cgi_path](Webserv-Config-Http-Directives.md#cgi_path)
+- [cgi_path](Webserv-Config-Http-Directives#cgi_path)
 
-- [http](Webserv-Config-Http-Directives.md#http)
+- [http](Webserv-Config-Http-Directives#http)
 
-- [listen](Webserv-Config-Http-Directives.md#listen)
+- [listen](Webserv-Config-Http-Directives#listen)
 
-- [location](Webserv-Config-Http-Directives.md#location)
+- [location](Webserv-Config-Http-Directives#location)
 
-- [proxy_pass](Webserv-Config-Http-Directives.md#proxy_pass)
+- [proxy_pass](Webserv-Config-Http-Directives#proxy_pass)
 
-- [server](Webserv-Config-Http-Directives.md#server)
+- [server](Webserv-Config-Http-Directives#server)
 
-- [server_name](Webserv-Config-Http-Directives.md#server_name)
+- [server_name](Webserv-Config-Http-Directives#server_name)
 
 ## Example Configuration
 
